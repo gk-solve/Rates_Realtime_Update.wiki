@@ -1,8 +1,5 @@
 # Architecture
 
-Front-end URL
-https://webapprealtimersa.z6.web.core.windows.net
-
 ```mermaid
 flowchart TB
     Browser["Browser<br/>index.html"]
